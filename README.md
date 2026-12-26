@@ -1,8 +1,8 @@
 # Set Cover Blitz: Minimum Subsets in Least CPU
 
 [![Competition](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499.svg)](https://make.fun/c/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
-[![Rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/clealove4396/makefun-set-cover-blitz/rank.svg)](https://make.fun/c/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
-[![Reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/clealove4396/makefun-set-cover-blitz/reward.svg)](https://make.fun/c/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
+[![Rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/clealove4396/makefun-set-cover-blitz-v2/rank.svg)](https://make.fun/c/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
+[![Reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/clealove4396/makefun-set-cover-blitz-v2/reward.svg)](https://make.fun/c/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
 
 Entry for the make.fun competition [Set Cover Blitz: Minimum Subsets in Least CPU](https://make.fun/c/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499).
 
